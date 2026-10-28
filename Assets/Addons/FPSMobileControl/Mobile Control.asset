@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a776487618c5eca41bfe2a54260297f7, type: 3}
+  m_Name: Mobile Control
+  m_EditorClassIdentifier: 
+  Name: Mobile Control
+  Version: 1.8.0
+  MinMFPSVersion: 1.10.0
+  Instructions: "<b><size=16>Integration</size></b>\n\r\n \u2589 Import the package
+    in the MFPS 2.0 project.\r\n\n \u2589 Go to the top navigation menu <i>MFPS ->
+    Addons -> MobileControl and click on <b>Enable</b>.</i>\n\n \u2589 Open the <?link=asset:Assets/MFPS/Scenes/RoomUI.unity>RoomUI</link>
+    scene and then nagivate to the top navigation menu: <i>MFPS > Addons > MobileControl
+    > <b>Integrate</b>.</i>\n\n \u2589 Done!.\r\n\n<?line=1></line>\n  \r\n<b><size=16>Test</size></b>\n\r\n 
+    - For test the mobile controls you have two options: Build the game for IOS or
+    android or use Unity Remote app for test from editor\r\n    info about Unity
+    Remote:\n    <?link=https://docs.unity3d.com/Manual/UnityRemote5.html >https://docs.unity3d.com/Manual/UnityRemote5.html\r</link>\n  
+    in editor still will work the PC controls.\r\n\t\r\n<b>Notes:\r</b>\n\r\n - You
+    may need set up the default sensitivity for the touch pad, you can do this in
+    'GameData' in MFPS Resources folder,\r\n    also the default invert mouse options
+    from the room settings menu.\r\n\r\n  - For disable / enable Auto Fire feature,
+    you can do it in <b>MobileControlSettings</b> -> Auto Weapon Fire."
+  TutorialScript: DocumentationMobileControl
+  IntegrationScript: 
+  DefineSymbol: MFPSM
