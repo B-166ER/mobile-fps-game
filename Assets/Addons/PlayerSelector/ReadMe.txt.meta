@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ecd76f4e932984c4cb7d9a0c00bcb6a7
+timeCreated: 1488926045
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/ReadMe.txt
+  uploadId: 854386

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2da89101596c45842b497159e1e6e275
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Art/Model/Materials/cap.mat
+  uploadId: 854386

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4b818f3b841dd61478e9904d8405c0ac
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Art/Model/Materials/hat (black).mat
+  uploadId: 854386

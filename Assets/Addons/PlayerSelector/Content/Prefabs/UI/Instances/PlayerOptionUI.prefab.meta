@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 544f4592edb4b024a88db97c8abbb930
+timeCreated: 1488920977
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Prefabs/UI/Instances/PlayerOptionUI.prefab
+  uploadId: 854386

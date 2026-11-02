@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 2ed3caf67d74bae40833872181a1a78c
+timeCreated: 1488922350
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Scripts/Runtime/Core/bl_PlayerSelectorUI.cs
+  uploadId: 854386

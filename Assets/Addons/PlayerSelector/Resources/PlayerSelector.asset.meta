@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f82e07c72e7c9a54287bf53d48af3b0a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Resources/PlayerSelector.asset
+  uploadId: 854386

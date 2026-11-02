@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 12117f21dd982584494c7fe50df6419f
+timeCreated: 1543641724
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Art/Animations/SelectUI.controller
+  uploadId: 854386

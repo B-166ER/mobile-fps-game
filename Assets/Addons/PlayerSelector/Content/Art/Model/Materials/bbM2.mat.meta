@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9bce3bb889d48034396ce9ac474fa0f8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Art/Model/Materials/bbM2.mat
+  uploadId: 854386

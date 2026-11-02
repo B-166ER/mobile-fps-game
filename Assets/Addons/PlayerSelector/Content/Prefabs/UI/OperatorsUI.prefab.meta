@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 89d352f139b37a746bd3294415893a48
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Prefabs/UI/OperatorsUI.prefab
+  uploadId: 854386

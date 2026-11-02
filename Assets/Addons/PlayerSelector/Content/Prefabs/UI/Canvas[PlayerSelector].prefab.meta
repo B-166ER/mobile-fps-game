@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ed24ba8cf38db7b4386f9f5c0049beec
+timeCreated: 1488925479
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Prefabs/UI/Canvas[PlayerSelector].prefab
+  uploadId: 854386

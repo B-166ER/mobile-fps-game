@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1db0a4c698ef4234099273a29d34a23f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Resources/MPlayer [PS].prefab
+  uploadId: 854386

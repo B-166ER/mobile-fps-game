@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5e976b5da5723645a6280b0f06a7d7b, type: 3}
+  m_Name: PlayerSelector
+  m_EditorClassIdentifier: 
+  AllPlayers:
+  - Name: Recon Soldier
+    Icon: {fileID: 21300000, guid: 7bfe09ccae29b164ba5f7d6818bdf3e4, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 6815011157380838872, guid: 242aa8d781fa6bd4eb5358bcc67ad2e8, type: 3}
+    SkinID: 0
+    ID: 0
+    team: 1
+  - Name: Delta Soldier
+    Icon: {fileID: 21300000, guid: 10a56803d307c9846b9bf44c887af459, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 5344537289304939637, guid: 353e316434d9793459b9f62107ccc19f, type: 3}
+    SkinID: 0
+    ID: 1
+    team: 2
+  - Name: Operator 1
+    Icon: {fileID: 21300000, guid: 9b18b3e1545de804290cc82eda309b6e, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 0
+    ID: 2
+    team: 1
+  - Name: Operator 2
+    Icon: {fileID: 21300000, guid: 1b06f477d90517943a96dca5f666ffa5, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 1
+    ID: 3
+    team: 1
+  - Name: Operator 3
+    Icon: {fileID: 21300000, guid: bf24a65d9e31d5642a6b0ff511ee58ef, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 2
+    ID: 4
+    team: 1
+  - Name: Operator 4
+    Icon: {fileID: 21300000, guid: fe8dd5eb451d51540b9478032e877276, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 3
+    ID: 5
+    team: 1
+  - Name: Operator 5
+    Icon: {fileID: 21300000, guid: 9c494049cc01f914ca6d47108650daf3, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 4
+    ID: 6
+    team: 1
+  - Name: Operator 6
+    Icon: {fileID: 21300000, guid: 2b47e5f350330d14d8a7f55188317c09, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 5
+    ID: 7
+    team: 2
+  - Name: Operator 7
+    Icon: {fileID: 21300000, guid: b668ffbafa4000e4a8f9024070e0d00a, type: 3}
+    Unlockability:
+      UnlockMethod: 3
+      ItemType: 2
+      Price: 1000
+      UnlockAtLevel: 75
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 6
+    ID: 8
+    team: 2
+  - Name: Operator 8
+    Icon: {fileID: 21300000, guid: fd62a496d77d5774787cf04209b17f3f, type: 3}
+    Unlockability:
+      UnlockMethod: 1
+      ItemType: 2
+      Price: 1000
+      UnlockAtLevel: 0
+      NoAllowedCoins: 00000000
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 7
+    ID: 9
+    team: 2
+  - Name: Operator 9
+    Icon: {fileID: 21300000, guid: 04ffe710621476b4cae85c640bd36072, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 1000
+      UnlockAtLevel: 50
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 8
+    ID: 10
+    team: 2
+  - Name: Operator 10
+    Icon: {fileID: 21300000, guid: 1501a9bfcf2cf0f469bae53b6a00f784, type: 3}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 2
+      Price: 1000
+      UnlockAtLevel: 65
+      NoAllowedCoins: 
+    ItemID: 0
+    Prefab: {fileID: 2942572675074391933, guid: 1db0a4c698ef4234099273a29d34a23f, type: 3}
+    SkinID: 9
+    ID: 11
+    team: 2
+  Team1Players: 000000000200000003000000040000000500000006000000
+  Team2Players: 010000000700000008000000090000000a0000000b000000
+  FFAPlayers: 010000000000000002000000030000000700000008000000090000000a0000000b000000
+  Team1Bots:
+  - {fileID: 3538422504253550603, guid: 2d7bac90fae8ff44f8e272e080e9e4e8, type: 3}
+  - {fileID: 3538422504253550603, guid: 9a08bdf787ec8204e957886e96b5afc8, type: 3}
+  Team2Bots:
+  - {fileID: 3538422504253550603, guid: 2d7bac90fae8ff44f8e272e080e9e4e8, type: 3}
+  - {fileID: 3538422504253550603, guid: 9a08bdf787ec8204e957886e96b5afc8, type: 3}
+  PlayerSelectorMode: 1
+  RandomizeBots: 0
+  useInOfflineMode: 1
+  inMatchUIPrefab: {fileID: 1000012334117376, guid: ed24ba8cf38db7b4386f9f5c0049beec, type: 3}

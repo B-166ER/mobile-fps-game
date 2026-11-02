@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0f40578aa6aec4444bbf2724b001c73f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Art/Skins/Soldier/Materials/body
+    9.mat
+  uploadId: 854386

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6310f52f7415e63448aae2440c716a57
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Scripts/Runtime/UI/bl_PSTeamUI.cs
+  uploadId: 854386

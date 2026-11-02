@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ff10b4da50c187948b00776855557d04
+timeCreated: 1488924041
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 358530
+  packageName: Player Selector - MFPS Addon
+  packageVersion: 1.0
+  assetPath: Assets/Addons/PlayerSelector/Content/Art/Animations/Content.controller
+  uploadId: 854386
