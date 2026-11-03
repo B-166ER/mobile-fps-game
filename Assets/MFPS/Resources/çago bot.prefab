@@ -216,7 +216,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   reuseModel: 1
-  playerPrefabBinding: {fileID: 3941717317445929405, guid: 4efe71fbf266efd4b9668e726263e0f0, type: 3}
+  playerPrefabBinding: {fileID: 7603678956352846615, guid: a02cbe2b9a2abf54eb933582ce2cfd97, type: 3}
   playerSkinId: 0
   modelOffset: {x: 0, y: 0, z: 0}
   botAnimatorController: {fileID: 22100000, guid: c9971891aa3a9c14c9393ec1d837bf8b, type: 2}

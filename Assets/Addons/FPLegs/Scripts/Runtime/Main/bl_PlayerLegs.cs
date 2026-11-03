@@ -558,6 +558,18 @@ public class bl_PlayerLegs : bl_MonoBehaviour
         if (shadowAnimator != null) shadowAnimator.SetInteger(hashUpperState, _fpState);
     }
 
+    // [custom] cache of double-sided copies used only by the shadow body
+    private static readonly Dictionary<Material, Material> doubleSidedShadowMats = new Dictionary<Material, Material>();
+    private static Material GetDoubleSidedShadowMaterial(Material source)
+    {
+        if (source == null) return null;
+        if (doubleSidedShadowMats.TryGetValue(source, out var cached) && cached != null) return cached;
+        var copy = new Material(source) { name = source.name + " (ShadowBothSides)" };
+        if (copy.HasProperty("_Cull")) copy.SetFloat("_Cull", (float)CullMode.Off);
+        doubleSidedShadowMats[source] = copy;
+        return copy;
+    }
+
     /// <summary>
     /// 
     /// </summary>
@@ -598,6 +610,10 @@ public class bl_PlayerLegs : bl_MonoBehaviour
         foreach (var renderer in renderers)
         {
             renderer.shadowCastingMode = ShadowCastingMode.ShadowsOnly;
+            // [custom] double-sided shadow materials so open/cut mesh pieces don't leave holes in the shadow
+            var mats = renderer.sharedMaterials;
+            for (int m = 0; m < mats.Length; m++) mats[m] = GetDoubleSidedShadowMaterial(mats[m]);
+            renderer.sharedMaterials = mats;
         }
         shadowAnimator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
 

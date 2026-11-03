@@ -26,8 +26,8 @@ MonoBehaviour:
     NoAllowedGameModes: 
   - ShowName: Thorba
     m_Scene: {fileID: 102900000, guid: 48208a599729d45499a5620ca931e538, type: 3}
-    RealSceneName: 
-    Path: 
+    RealSceneName: Thorba
+    Path: Assets/Thorba/Thorba.unity
     Preview: {fileID: 21300000, guid: 482f65b4adfd2e04a8686800e24df620, type: 3}
     NoAllowedGameModes: 
   AllWeapons:
@@ -488,8 +488,8 @@ MonoBehaviour:
   Player2: {fileID: 8269520186984634776, guid: 353e316434d9793459b9f62107ccc19f, type: 3}
   Player1SkinID: 0
   Player2SkinID: 0
-  BotTeam1: {fileID: 3538422504253550603, guid: 2d7bac90fae8ff44f8e272e080e9e4e8, type: 3}
-  BotTeam2: {fileID: 3538422504253550603, guid: 9a08bdf787ec8204e957886e96b5afc8, type: 3}
+  BotTeam1: {fileID: 3538422504253550603, guid: 0b026442bd2cf9f44aa392004bc918a3, type: 3}
+  BotTeam2: {fileID: 3538422504253550603, guid: 0b026442bd2cf9f44aa392004bc918a3, type: 3}
   gameCoins:
   - {fileID: 11400000, guid: a8e2d139cede6ec4dbb43712a6f9a86f, type: 2}
   - {fileID: 11400000, guid: 6249e2dd81be65b448a55259fd1d2bea, type: 2}
