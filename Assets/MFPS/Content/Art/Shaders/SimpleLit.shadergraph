@@ -1260,7 +1260,7 @@
     "m_ActiveSubTarget": {
         "m_Id": "03744ecda0f4408b9237b276a9f13f5a"
     },
-    "m_AllowMaterialOverride": false,
+    "m_AllowMaterialOverride": true,
     "m_SurfaceType": 0,
     "m_ZTestMode": 4,
     "m_ZWriteControl": 0,
