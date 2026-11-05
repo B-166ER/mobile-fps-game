@@ -23,7 +23,7 @@ const DATA_BASE_PASSWORD = 'DB_PASSWORD_HERE';
 const SECRET_KEY = '123456'; //IMPORTANT! has to match with the SecretKey in the game client.
 
 const PER_TO_PER_ENCRYPTION = true; // have to match with the Peer To Peer Encryption in the game client.
-const ADMIN_EMAIL = 'admin@domain.com';
+const ADMIN_EMAIL = 'no-reply@fps-mobile-online-gateway.com';
 const GAME_NAME = 'Game Name Here';
 const DEMO_MODE = false; // Set to true to disable certain actions for demo purposes.
 
@@ -437,7 +437,7 @@ class Utils
      * @param string $Protocol The protocol to use (http:// or https://)
      * @return string The complete URL to the current directory
      */
-    public static function get_current_file_url(string $Protocol = 'http://'): string
+    public static function get_current_file_url(string $Protocol = 'https://'): string
     {
         $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
         $uri = $_SERVER['REQUEST_URI'] ?? '/';

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b55a2495e855d4b42af31d8d4a657ed7, type: 3}
   m_Name: LoginDataBasePro
   m_EditorClassIdentifier: 
-  PhpHostPath: https://www.lovattocloud.com/demo/ulsp/rest-v4/
-  SecretKey: 123456
+  PhpHostPath: https://fps-mobile-online-gateway.com/php/
+  SecretKey: ~aU382tSH9#iJF=wDsNKz8wEbX_ZjuSy
   OnLoginLoadLevel: MainMenu
   CheckGameVersion: 0
   PeerToPeerEncryption: 1

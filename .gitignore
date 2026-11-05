@@ -63,3 +63,10 @@ sysinfo.txt
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Android signing keys - never commit
+*.keystore
+*.jks
+
+# Android native build temp
+/.utmp/

@@ -108,7 +108,7 @@ class DatabaseCreator
     private function checkTable(): void
     {
         try {
-            $sql = "SHOW TABLES LIKE ?";
+            $sql = "SELECT 1 FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name = ? LIMIT 1";
             $stmt = $this->connection->prepare($sql);
 
             if (!$stmt) {

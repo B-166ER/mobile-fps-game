@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34f7d2b8c1038504f877ca2dba836fd2, type: 3}
   m_Name: GlobalReferences
   m_EditorClassIdentifier: 
-  databaseHandler: {fileID: 11400000, guid: 45562c1c9b58f4942a7ee0b3f1da6b71, type: 2}
+  databaseHandler: {fileID: 11400000, guid: 20512a7b00afc184a98abd96a2b32dee, type: 2}
   sceneLoader: {fileID: 11400000, guid: 29378ef374afdda4997808cca6533c28, type: 2}
   MFPSAudioMixer: {fileID: 24100000, guid: 3f20cadf16b3ac5489009d1f5827cb40, type: 2}
   BadWordsDatabase: {fileID: 4900000, guid: 1c14fb9b0f84a9541bcb725f97ca4b7f, type: 3}
