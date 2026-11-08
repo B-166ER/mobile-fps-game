@@ -218,6 +218,74 @@ MonoBehaviour:
       UnlockAtLevel: 0
       NoAllowedCoins: 
     GunIcon: {fileID: 21300000, guid: ea263cad39134c54eb9d9ff6075bd99b, type: 3}
+  - Name: Knife Bayonet
+    Key: teS1oU6
+    Type: 6
+    Active: 1
+    Damage: 60
+    FireRate: 0.7
+    ReloadTime: 1
+    Range: 2
+    Accuracy: 1
+    Weight: 1.6
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 0
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    GunIcon: {fileID: 21300000, guid: 38349530c3a41fd4a8ecc2df82a57e3a, type: 3}
+  - Name: Knife Butterfly
+    Key: Mv8RTIT
+    Type: 6
+    Active: 1
+    Damage: 60
+    FireRate: 0.7
+    ReloadTime: 1
+    Range: 2
+    Accuracy: 1
+    Weight: 1.6
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 0
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    GunIcon: {fileID: 21300000, guid: 38349530c3a41fd4a8ecc2df82a57e3a, type: 3}
+  - Name: Knife Machete
+    Key: qNoSbF1
+    Type: 6
+    Active: 1
+    Damage: 60
+    FireRate: 0.7
+    ReloadTime: 1
+    Range: 2
+    Accuracy: 1
+    Weight: 1.6
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 0
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    GunIcon: {fileID: 21300000, guid: 38349530c3a41fd4a8ecc2df82a57e3a, type: 3}
+  - Name: Knife Carambit
+    Key: hoUomnY
+    Type: 6
+    Active: 1
+    Damage: 60
+    FireRate: 0.7
+    ReloadTime: 1
+    Range: 2
+    Accuracy: 1
+    Weight: 1.6
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 0
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    GunIcon: {fileID: 21300000, guid: 38349530c3a41fd4a8ecc2df82a57e3a, type: 3}
   scoreSettings: {fileID: 11400000, guid: a441348b66b8e0d4da86fb718056cd78, type: 2}
   defaultSettings: {fileID: 11400000, guid: 5fadfa78dabe7f6429f21e8ed3cc747b, type: 2}
   gameModes:

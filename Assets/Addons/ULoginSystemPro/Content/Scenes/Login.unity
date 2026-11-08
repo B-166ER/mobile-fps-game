@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: af36b9da7055cf444b016a0d7e378d7e, type: 2}
   m_LightingSettings: {fileID: 1406293081}
 --- !u!196 &5
 NavMeshSettings:
@@ -33396,6 +33396,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 224000012515212284, guid: b8a1960c0b2cf874d881edc4a46c0ffc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2605329309323179231, guid: b8a1960c0b2cf874d881edc4a46c0ffc, type: 3}
+      propertyPath: m_ActiveFontFeatures.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2605329310541994524, guid: b8a1960c0b2cf874d881edc4a46c0ffc, type: 3}
+      propertyPath: m_ActiveFontFeatures.Array.size
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
