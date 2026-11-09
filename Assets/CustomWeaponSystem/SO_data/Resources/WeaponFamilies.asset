@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb9a22cb345d99e47918eac617b0aa67, type: 3}
+  m_Name: WeaponFamilies
+  m_EditorClassIdentifier: Assembly-CSharp::CustomWeaponSystem.CWS_WeaponFamilies
+  Families:
+  - Name: Rifle
+    DefaultGunID: 0
+    Variants: 00000000
+  - Name: Pistol
+    DefaultGunID: 1
+    Variants: 01000000
+  - Name: Shotgun
+    DefaultGunID: 2
+    Variants: 02000000
+  - Name: Grenade
+    DefaultGunID: 3
+    Variants: 03000000
+  - Name: Sniper
+    DefaultGunID: 4
+    Variants: 04000000
+  - Name: Knife
+    DefaultGunID: 5
+    Variants: 050000000b0000000c0000000d0000000e000000
+  - Name: Molotov
+    DefaultGunID: 6
+    Variants: 06000000
+  - Name: Grenade Launcher
+    DefaultGunID: 7
+    Variants: 07000000
+  - Name: Flash Grenade
+    DefaultGunID: 8
+    Variants: 08000000
+  - Name: AR
+    DefaultGunID: 9
+    Variants: 09000000
+  - Name: Fists
+    DefaultGunID: 10
+    Variants: 0a000000

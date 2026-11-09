@@ -281,6 +281,76 @@ MonoBehaviour:
       - Name: Extended
         ID: 1
         Description: 
+  - WeaponName: Knife
+    GunID: 5
+    Camos:
+    - Name: Default
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 2100000, guid: e4f57f9a2c11456458d9a1ca65fbe24d, type: 2}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 5
+    Attachments:
+      Suppressers: []
+      Sights: []
+      Foregrips: []
+      Magazines: []
+  - WeaponName: Knife Bayonet
+    GunID: 11
+    Camos:
+    - Name: Default
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 2100000, guid: bfd3589ec5666ce408c56b12b635b6f2, type: 2}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 6
+    Attachments:
+      Suppressers: []
+      Sights: []
+      Foregrips: []
+      Magazines: []
+  - WeaponName: Knife Butterfly
+    GunID: 12
+    Camos:
+    - Name: Default
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 2100000, guid: ea604a325e910eb4d8d21a3b345d9d3d, type: 2}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 7
+    Attachments:
+      Suppressers: []
+      Sights: []
+      Foregrips: []
+      Magazines: []
+  - WeaponName: Knife Machete
+    GunID: 13
+    Camos:
+    - Name: Default
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 2100000, guid: 7c86d32bfc9e0c141be2746f11517d0f, type: 2}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 8
+    Attachments:
+      Suppressers: []
+      Sights: []
+      Foregrips: []
+      Magazines: []
+  - WeaponName: Knife Carambit
+    GunID: 14
+    Camos:
+    - Name: Default
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 2100000, guid: 0cf8fb1b9bf49884a86d0911b45b105f, type: 2}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 9
+    Attachments:
+      Suppressers: []
+      Sights: []
+      Foregrips: []
+      Magazines: []
   GlobalCamos:
   - Name: Default
     Icon: {fileID: 21300000, guid: 104c4440614ce2341a2e47bc7244921d, type: 3}

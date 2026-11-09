@@ -147,10 +147,10 @@ public class bl_ClassManager : ScriptableObject
 
         gm.CurrentLoadout = pcl;
 
-        gm.AddWeaponToSlot(0, gm.GetGunOnListById(pcl.Primary), true);
-        gm.AddWeaponToSlot(1, gm.GetGunOnListById(pcl.Secondary), true);
-        gm.AddWeaponToSlot(2, gm.GetGunOnListById(pcl.Letal), true);
-        gm.AddWeaponToSlot(3, gm.GetGunOnListById(pcl.Perks), true);
+        gm.AddWeaponToSlot(0, gm.GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Primary)), true); // [CWS]
+        gm.AddWeaponToSlot(1, gm.GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Secondary)), true); // [CWS]
+        gm.AddWeaponToSlot(2, gm.GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Letal)), true); // [CWS]
+        gm.AddWeaponToSlot(3, gm.GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Perks)), true); // [CWS]
     }
 
     /// <summary>

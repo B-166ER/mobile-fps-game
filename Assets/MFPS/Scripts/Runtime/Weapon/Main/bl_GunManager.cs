@@ -210,10 +210,10 @@ public class bl_GunManager : bl_MonoBehaviour
         CurrentLoadout = pcl;
 
         // Assign the player class loadout weapons
-        AddWeaponToSlot(0, GetGunOnListById(pcl.Primary), true);
-        AddWeaponToSlot(1, GetGunOnListById(pcl.Secondary), true);
-        AddWeaponToSlot(2, GetGunOnListById(pcl.Letal), true);
-        AddWeaponToSlot(3, GetGunOnListById(pcl.Perks), true);
+        AddWeaponToSlot(0, GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Primary)), true); // [CWS]
+        AddWeaponToSlot(1, GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Secondary)), true); // [CWS]
+        AddWeaponToSlot(2, GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Letal)), true); // [CWS]
+        AddWeaponToSlot(3, GetGunOnListById(CustomWeaponSystem.CWS_Resolver.Resolve(pcl.Perks)), true); // [CWS]
 
         // if you want to add more weapons you can do it here
         // e.g AddWeaponToSlot(4, GetGunOnListById(pcl.Custom), true);

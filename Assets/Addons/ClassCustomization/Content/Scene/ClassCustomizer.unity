@@ -4536,7 +4536,6 @@ GameObject:
   m_Component:
   - component: {fileID: 394547771}
   - component: {fileID: 394547774}
-  - component: {fileID: 394547773}
   - component: {fileID: 394547772}
   m_Layer: 9
   m_Name: AnimSoldier
@@ -4577,33 +4576,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58b7c8388ffdc9e46af9f4adfc493f29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!205 &394547773
-LODGroup:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 394547770}
-  serializedVersion: 2
-  m_LocalReferencePoint: {x: 0, y: 0, z: 0}
-  m_Size: 1
-  m_FadeMode: 0
-  m_AnimateCrossFading: 0
-  m_LastLODIsBillboard: 0
-  m_LODs:
-  - screenRelativeHeight: 0.3673415
-    fadeTransitionWidth: 0
-    renderers:
-    - renderer: {fileID: 1019184183}
-  - screenRelativeHeight: 0.115453415
-    fadeTransitionWidth: 0
-    renderers:
-    - renderer: {fileID: 594394477}
-  - screenRelativeHeight: 0.007228801
-    fadeTransitionWidth: 0
-    renderers:
-    - renderer: {fileID: 701418004}
-  m_Enabled: 1
 --- !u!95 &394547774
 Animator:
   serializedVersion: 7
@@ -22282,6 +22254,18 @@ MonoBehaviour:
     - Name: Fists
       GunID: 10
       isEnabled: 1
+    - Name: Knife Bayonet
+      GunID: 11
+      isEnabled: 1
+    - Name: Knife Butterfly
+      GunID: 12
+      isEnabled: 1
+    - Name: Knife Machete
+      GunID: 13
+      isEnabled: 1
+    - Name: Knife Carambit
+      GunID: 14
+      isEnabled: 1
   engineerWeapons:
     AllWeapons:
     - Name: Rifle
@@ -22316,6 +22300,18 @@ MonoBehaviour:
       isEnabled: 1
     - Name: Fists
       GunID: 10
+      isEnabled: 1
+    - Name: Knife Bayonet
+      GunID: 11
+      isEnabled: 1
+    - Name: Knife Butterfly
+      GunID: 12
+      isEnabled: 1
+    - Name: Knife Machete
+      GunID: 13
+      isEnabled: 1
+    - Name: Knife Carambit
+      GunID: 14
       isEnabled: 1
   supportWeapons:
     AllWeapons:
@@ -22352,6 +22348,18 @@ MonoBehaviour:
     - Name: Fists
       GunID: 10
       isEnabled: 1
+    - Name: Knife Bayonet
+      GunID: 11
+      isEnabled: 1
+    - Name: Knife Butterfly
+      GunID: 12
+      isEnabled: 1
+    - Name: Knife Machete
+      GunID: 13
+      isEnabled: 1
+    - Name: Knife Carambit
+      GunID: 14
+      isEnabled: 1
   reconWeapons:
     AllWeapons:
     - Name: Rifle
@@ -22386,6 +22394,18 @@ MonoBehaviour:
       isEnabled: 0
     - Name: Fists
       GunID: 10
+      isEnabled: 1
+    - Name: Knife Bayonet
+      GunID: 11
+      isEnabled: 1
+    - Name: Knife Butterfly
+      GunID: 12
+      isEnabled: 1
+    - Name: Knife Machete
+      GunID: 13
+      isEnabled: 1
+    - Name: Knife Carambit
+      GunID: 14
       isEnabled: 1
 --- !u!114 &6408057975990791156
 MonoBehaviour:
