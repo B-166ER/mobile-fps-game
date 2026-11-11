@@ -2037,6 +2037,7 @@ GameObject:
   m_Component:
   - component: {fileID: 654036132}
   - component: {fileID: 654036131}
+  - component: {fileID: 654036133}
   m_Layer: 0
   m_Name: '[CWS] Custom Weapon System'
   m_TagString: Untagged
@@ -2056,6 +2057,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dce0e0f09849b8d4ea5b07775118e11a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomWeaponSystem.CWS_CustomizerFamilySlots
+  dropdownBackground: {r: 0, g: 0, b: 0, a: 0.8}
+  scrollbarTrack: {r: 1, g: 1, b: 1, a: 0.08}
+  scrollbarHandle: {r: 1, g: 1, b: 1, a: 0.45}
+  gap: 4
+  screenMargin: 6
+  rowSpacing: 2
+  padding: 2
+  scrollbarWidth: 4
   saveButtonOverride: {fileID: 0}
 --- !u!4 &654036132
 Transform:
@@ -2072,6 +2081,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &654036133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 654036130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4974245de7bf2a54aaca346a9fda5625, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CustomWeaponSystem.CWS_CustomizerScreenControls
+  showSeparateButton: 0
+  showRandomizeButton: 0
+  allowExplode: 0
+  camoButtonLabel: CAMO
+  camoButtonSize: {x: 100, y: 22}
+  hideWhenOnlyDefaultCamo: 1
 --- !u!1001 &672715948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14884,7 +14911,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4200120233637494686}
   m_HandleRect: {fileID: 4200120233637494656}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:

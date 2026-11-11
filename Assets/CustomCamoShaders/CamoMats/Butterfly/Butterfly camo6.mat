@@ -1,31 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-8960498927766149140
-MonoBehaviour:
-  m_ObjectHideFlags: 11
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 639247ca83abc874e893eb93af2b5e44, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 0
---- !u!114 &-64835293880309148
-MonoBehaviour:
-  m_ObjectHideFlags: 11
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
-  version: 10
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -33,37 +7,36 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: M9 1
-  m_Shader: {fileID: -6465566751694194690, guid: bcc406f003078b545a2a5ee30d039373, type: 3}
+  m_Name: Butterfly camo6
+  m_Shader: {fileID: 4800000, guid: bfc0ad506db224842860c4f274482676, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _METALLICSPECGLOSSMAP
+  - _NORMALMAP
+  - _OCCLUSIONMAP
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses:
-  - MOTIONVECTORS
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses: []
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - Texture2D_066c84de84474422be3cf18209854bb7:
-        m_Texture: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - Texture2D_7b96bef87cee4e72aa87c23447cc17e2:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - Texture2D_b59f168147394b388a9eaebf15176fa7:
-        m_Texture: {fileID: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: ed5bfbdd1572f354cb1d243dcab21f64, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: b109f40c45070b7459d8fb12b94266af, type: 3}
+        m_Texture: {fileID: 2800000, guid: 318ab2c8391b1bb48983443c8b1ba0a6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CamoTex:
+        m_Texture: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -83,15 +56,15 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: db7e379758e376643bd7023bc32e0c2b, type: 3}
+        m_Texture: {fileID: 2800000, guid: ed5bfbdd1572f354cb1d243dcab21f64, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
-        m_Texture: {fileID: 2800000, guid: e162c5e3405bc5244b62124d6552efa1, type: 3}
+        m_Texture: {fileID: 2800000, guid: 07d999d9d9ff76c46abc50dc91fa740e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
-        m_Texture: {fileID: 2800000, guid: 6785acc5d4ee2044281f8d25ff67b8c4, type: 3}
+        m_Texture: {fileID: 2800000, guid: c04bf379296453445aac60615deaf60a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ParallaxMap:
@@ -99,7 +72,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
-        m_Texture: {fileID: 2800000, guid: e162c5e3405bc5244b62124d6552efa1, type: 3}
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -116,52 +89,78 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - Vector1_2a269f72d3c94213bce42c26aa9b5b67: 0
-    - Vector1_3aa73ae9d9d6407d994f51d342e2732c: 10
-    - Vector1_5008760947a848a19b527cdde6605c4d: 0.659
-    - Vector1_80c3a247064345efafbb080c6940a1a1: 119
-    - Vector1_822eb20822054f9ea787f8227a87fd19: 1.02
-    - Vector1_c21b6601ec9841ddb5f76a254d06ad0a: 2.02
-    - Vector1_f38c66d3d33a44098cc89032cd26c9cc: -0.87
-    - Vector1_f38c66d3d33a44098cc89032cd26c9cc_1: -0.87
+    - _AddPrecomputedVelocity: 0
     - _AlphaClip: 0
     - _AlphaToMask: 0
-    - _BUILTIN_QueueControl: 0
-    - _BUILTIN_QueueOffset: 0
+    - _BlackCutoff: 0
+    - _BlackSoftness: 0.055
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
-    - _CastShadows: 1
+    - _CamoRotation: 92
+    - _CamoScale: 3.3
+    - _CamoStrength: 1
+    - _CamoUseAlpha: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
+    - _CutoffBack: 0
+    - _CutoffBottom: 0
+    - _CutoffFront: 0
+    - _CutoffLeft: 0
+    - _CutoffLocalSpace: 1
+    - _CutoffRight: 0
+    - _CutoffSoftness: 0
+    - _CutoffTop: 0
+    - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _GlossMapScale: 0.441
-    - _Glossiness: 0.247
+    - _EnvironmentReflections: 1
+    - _FlipHorizontal: 260.1
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
     - _GlossyReflections: 1
-    - _Metallic: 0.421
+    - _Metallic: 0
     - _Mode: 0
-    - _OcclusionStrength: 0.676
+    - _OcclusionStrength: 1
     - _Parallax: 0.02
-    - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
+    - _Smoothness: 1
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 0
+    - _UVOffsetX: 0
+    - _UVOffsetY: 0
     - _UVSec: 0
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
-    - _ZTest: 4
     - _ZWrite: 1
-    - _ZWriteControl: 0
     m_Colors:
-    - Vector4_4e6a44ecc4ce4939a16ee22084110edb: {r: 0.96, g: 1.5, b: 1.5, a: 0}
-    - _Color: {r: 0.8867924, g: 0.8867924, b: 0.8867924, a: 1}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _CamoColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _CutoffBoundsMax: {r: 0.00011631528, g: 0.000083228624, b: 0.0000749114, a: 0}
+    - _CutoffBoundsMin: {r: -0.000015235288, g: -0.00008322714, b: -0.0011789721, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ProjectionAxis: {r: 1, g: 0, b: 0, a: 0}
     - _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
+--- !u!114 &2803578330275856194
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

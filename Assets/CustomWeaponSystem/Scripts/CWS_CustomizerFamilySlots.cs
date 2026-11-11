@@ -163,6 +163,9 @@ namespace CustomWeaponSystem
 
             state.FamilyInfoButton.Init(state.CurrentCustomizer); // icon of the current weapon
             ApplyFamilyButtonLabel(state);
+            // Replace the click event: the prefab's own OnSelect (MFPS) would slide in a weapon. The family
+            // button only opens the dropdown; a weapon is shown when the player picks one there.
+            state.FamilyInfoButton.button.onClick = new Button.ButtonClickedEvent();
             state.FamilyInfoButton.button.onClick.AddListener(() => OnFamilyButtonClicked(state));
 
             _families.Add(state);
@@ -198,17 +201,7 @@ namespace CustomWeaponSystem
             var resolved = FindCustomizerForGunId(ResolveGunIdForFamily(state));
             if (resolved != null) state.CurrentCustomizer = resolved;
 
-            // MFPS's own OnSelect (persistent listener on the prefab) already showed the button's weapon;
-            // only show again if that is not the family's current weapon.
-            var shownByMfps = CustomizerWeaponField?.GetValue(state.FamilyInfoButton) as bl_Customizer;
-            if (shownByMfps != state.CurrentCustomizer || state.FamilyInfoButton.button.onClick.GetPersistentEventCount() == 0)
-            {
-                state.FamilyInfoButton.Init(state.CurrentCustomizer);
-                ApplyFamilyButtonLabel(state);
-                _manager.ShowCustomizerWeapon(state.CurrentCustomizer);
-            }
-
-            MarkFamilySelected(state);
+            // No weapon change here: only the dropdown opens/closes.
             if (!wasOpen) OpenDropdown(state);
         }
 
@@ -294,7 +287,10 @@ namespace CustomWeaponSystem
                 ApplySavedMarker(infoBtn, gunId == savedGunId);
 
                 int capturedGunId = gunId;
-                bool mfpsShowsIt = infoBtn.button.onClick.GetPersistentEventCount() > 0;
+                // Our own click handler shows the weapon (slides it in) every time; MFPS's OnSelect is dropped
+                // so a row can never be blocked by its "selected" state.
+                infoBtn.button.onClick = new Button.ButtonClickedEvent();
+                bool mfpsShowsIt = false;
                 infoBtn.button.onClick.AddListener(() => OnVariantSelected(state, capturedGunId, mfpsShowsIt));
 
                 if (gunId == currentGunId)
@@ -306,7 +302,15 @@ namespace CustomWeaponSystem
             }
 
             LayoutDropdown();
-            if (currentRow != null) ApplyListSelection(currentRow);
+            // Every row stays clickable (MFPS's "selected" look disables the button, which made the saved
+            // weapon impossible to pick while another weapon was on screen). Only highlight the row whose
+            // weapon is actually on screen right now.
+            if (currentRow != null && _manager.CurrentCustomizer != null &&
+                CustomizerWeaponField?.GetValue(currentRow) as bl_Customizer == _manager.CurrentCustomizer)
+            {
+                ApplyListSelection(currentRow);
+                currentRow.button.interactable = true;
+            }
             ScrollToRow(currentIndex);
         }
 

@@ -1547,7 +1547,7 @@ MonoBehaviour:
     Magazines: []
   CamoRender:
     MaterialID: 0
-    Render: {fileID: 9003362667934549836}
+    Render: {fileID: 1452729587150195230}
     Info:
       Name: 
       GlobalID: 0

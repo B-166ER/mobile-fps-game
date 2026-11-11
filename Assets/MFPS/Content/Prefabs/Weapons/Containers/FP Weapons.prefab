@@ -139776,7 +139776,8 @@ GameObject:
   - component: {fileID: 6528357980725103268}
   - component: {fileID: 6291303622459956365}
   - component: {fileID: 5171709322180532620}
-  m_Layer: 0
+  - component: {fileID: 1884662783892065777}
+  m_Layer: 8
   m_Name: Knife Bayonet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -140013,6 +140014,36 @@ MonoBehaviour:
   _defaultPosition: {x: -100, y: 0, z: 0}
   _defaultRotation: {x: -100, y: 0, z: 0}
   _editorTabId: 0
+--- !u!114 &1884662783892065777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3853038920499228938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5ed518411d72644abf9dc3d3e9bd03e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bl_CustomizerWeapon
+  WeaponID: 6
+  ApplyOnStart: 1
+  Attachments:
+    Suppressers: []
+    Sights: []
+    Foregrips: []
+    Magazines: []
+  CamoRender:
+    MaterialID: 0
+    Render: {fileID: 6714195608212658082}
+    Info:
+      Name: 
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 0}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 0
+  TPWeaponMeshName: 
 --- !u!1 &3891736734936878189
 GameObject:
   m_ObjectHideFlags: 0
@@ -158310,7 +158341,8 @@ GameObject:
   - component: {fileID: 8897337333209075921}
   - component: {fileID: 7209534826896607632}
   - component: {fileID: 449478450275811146}
-  m_Layer: 0
+  - component: {fileID: 8461589287501521512}
+  m_Layer: 8
   m_Name: Knife Carambit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -158537,7 +158569,11 @@ MonoBehaviour:
   fireSoundPitch: {x: 0.98, y: 1.5}
   weaponRenders:
   - {fileID: 2380648409285745471}
-  - {fileID: 0}
+  - {fileID: 1395401559565790673}
+  - {fileID: 8805573216589475396}
+  - {fileID: 7127048337065937223}
+  - {fileID: 2918674106253502411}
+  - {fileID: 21743702926596017}
   playerSettings: {fileID: 0}
   FPState: 0
   canBeTakenWhenIsEmpty: 1
@@ -158547,6 +158583,36 @@ MonoBehaviour:
   _defaultPosition: {x: -100, y: 0, z: 0}
   _defaultRotation: {x: -100, y: 0, z: 0}
   _editorTabId: 0
+--- !u!114 &8461589287501521512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4316969382763446068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5ed518411d72644abf9dc3d3e9bd03e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bl_CustomizerWeapon
+  WeaponID: 9
+  ApplyOnStart: 1
+  Attachments:
+    Suppressers: []
+    Sights: []
+    Foregrips: []
+    Magazines: []
+  CamoRender:
+    MaterialID: 0
+    Render: {fileID: 21743702926596017}
+    Info:
+      Name: 
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 0}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 0
+  TPWeaponMeshName: 
 --- !u!1 &4317845750610826717
 GameObject:
   m_ObjectHideFlags: 0
@@ -158813,7 +158879,8 @@ GameObject:
   - component: {fileID: 8642403762219830762}
   - component: {fileID: 4607110701726946342}
   - component: {fileID: 1860363704829750179}
-  m_Layer: 0
+  - component: {fileID: 3240316593437649301}
+  m_Layer: 8
   m_Name: Knife Butterfly
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -159053,6 +159120,36 @@ MonoBehaviour:
   _defaultPosition: {x: -100, y: 0, z: 0}
   _defaultRotation: {x: -100, y: 0, z: 0}
   _editorTabId: 0
+--- !u!114 &3240316593437649301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4401651506137254260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5ed518411d72644abf9dc3d3e9bd03e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bl_CustomizerWeapon
+  WeaponID: 7
+  ApplyOnStart: 1
+  Attachments:
+    Suppressers: []
+    Sights: []
+    Foregrips: []
+    Magazines: []
+  CamoRender:
+    MaterialID: 0
+    Render: {fileID: 4131042728047839672}
+    Info:
+      Name: 
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 0}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 0
+  TPWeaponMeshName: 
 --- !u!1 &4451519185273403606
 GameObject:
   m_ObjectHideFlags: 0
@@ -192218,6 +192315,7 @@ GameObject:
   - component: {fileID: 5546679005712704964}
   - component: {fileID: 5311047625785792}
   - component: {fileID: 2449023695364837037}
+  - component: {fileID: 46434170162920816}
   m_Layer: 0
   m_Name: Knife
   m_TagString: Untagged
@@ -192455,6 +192553,36 @@ MonoBehaviour:
   _defaultPosition: {x: -100, y: 0, z: 0}
   _defaultRotation: {x: -100, y: 0, z: 0}
   _editorTabId: 6
+--- !u!114 &46434170162920816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5649939407410483244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5ed518411d72644abf9dc3d3e9bd03e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bl_CustomizerWeapon
+  WeaponID: 5
+  ApplyOnStart: 1
+  Attachments:
+    Suppressers: []
+    Sights: []
+    Foregrips: []
+    Magazines: []
+  CamoRender:
+    MaterialID: 0
+    Render: {fileID: 4718235607248993844}
+    Info:
+      Name: 
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 0}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 0
+  TPWeaponMeshName: 
 --- !u!1 &5664289356030369906
 GameObject:
   m_ObjectHideFlags: 0
@@ -207030,7 +207158,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.0000045, y: 1, z: 1.0000045}
+  m_LocalScale: {x: 1.0000046, y: 1, z: 1.0000046}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3724982904093066198}
@@ -246990,13 +247118,14 @@ GameObject:
   - component: {fileID: 8624502233159014774}
   - component: {fileID: 7870231483994196107}
   - component: {fileID: 7732030457900916362}
-  m_Layer: 0
+  - component: {fileID: 6928269702722997766}
+  m_Layer: 8
   m_Name: Knife Machete
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &8624502233159014774
 Transform:
   m_ObjectHideFlags: 0
@@ -247227,6 +247356,36 @@ MonoBehaviour:
   _defaultPosition: {x: -100, y: 0, z: 0}
   _defaultRotation: {x: -100, y: 0, z: 0}
   _editorTabId: 0
+--- !u!114 &6928269702722997766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8644590081774316505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5ed518411d72644abf9dc3d3e9bd03e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bl_CustomizerWeapon
+  WeaponID: 8
+  ApplyOnStart: 1
+  Attachments:
+    Suppressers: []
+    Sights: []
+    Foregrips: []
+    Magazines: []
+  CamoRender:
+    MaterialID: 0
+    Render: {fileID: 529225053765953226}
+    Info:
+      Name: 
+      GlobalID: 0
+      ID: 0
+      Camo: {fileID: 0}
+      OverridePreview: {fileID: 0}
+      ofWeaponID: 0
+  TPWeaponMeshName: 
 --- !u!1 &8656261542543464800
 GameObject:
   m_ObjectHideFlags: 0
@@ -268733,9 +268892,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1426730464432670764, guid: 30b84af2d14a85549ac747ce104774a0, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1946623449797662954, guid: 30b84af2d14a85549ac747ce104774a0, type: 3}
       propertyPath: m_Name
       value: Machete
+      objectReference: {fileID: 0}
+    - target: {fileID: 1946623449797662954, guid: 30b84af2d14a85549ac747ce104774a0, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2598175686556090636, guid: 30b84af2d14a85549ac747ce104774a0, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8804700760475834369, guid: 30b84af2d14a85549ac747ce104774a0, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -268763,6 +268938,10 @@ PrefabInstance:
     - target: {fileID: 1273021647258194797, guid: 53c9d6b96b5b0e348a52a179ae754faf, type: 3}
       propertyPath: m_Name
       value: Bayonet
+      objectReference: {fileID: 0}
+    - target: {fileID: 1273021647258194797, guid: 53c9d6b96b5b0e348a52a179ae754faf, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1936968802910947799, guid: 53c9d6b96b5b0e348a52a179ae754faf, type: 3}
       propertyPath: m_LocalPosition.x
@@ -268827,6 +269006,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9171640283420829028}
     m_Modifications:
+    - target: {fileID: 252945822334911559, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1180727683498114166, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2634277624978313699, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3570227996087567760, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.00007030116
@@ -268871,14 +269062,51 @@ PrefabInstance:
       propertyPath: m_Name
       value: Carambit
       objectReference: {fileID: 0}
+    - target: {fileID: 4233436283667750698, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5562340428362668880, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8925215230715705059, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+--- !u!23 &21743702926596017 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6447828449122097556, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+  m_PrefabInstance: {fileID: 6428455293299854885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &1395401559565790673 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5362380145974830068, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+  m_PrefabInstance: {fileID: 6428455293299854885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &2918674106253502411 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 8194089126144829934, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+  m_PrefabInstance: {fileID: 6428455293299854885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &7127048337065937223 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 4313932445788702562, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+  m_PrefabInstance: {fileID: 6428455293299854885}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7547339690214050741 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3570227996087567760, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
+  m_PrefabInstance: {fileID: 6428455293299854885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &8805573216589475396 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2523660834150572129, guid: 7c7ca7ab207628f4abfd59edb5a81083, type: 3}
   m_PrefabInstance: {fileID: 6428455293299854885}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8911664675592864550
@@ -268889,9 +269117,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5778262851139735757}
     m_Modifications:
+    - target: {fileID: 681262033676344138, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1858794068850951915, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5120320415609574380, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
       propertyPath: m_Name
       value: Butterfly
+      objectReference: {fileID: 0}
+    - target: {fileID: 5120320415609574380, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5495755930037815638, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
       propertyPath: m_LocalPosition.x
@@ -268933,10 +269173,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5907427370361102031, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7039770685325763858, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 681262033676344138, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3526873291095825912}
   m_SourcePrefab: {fileID: 100100000, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
 --- !u!23 &2746661069950245850 stripped
 MeshRenderer:
@@ -268963,3 +269214,27 @@ MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 2085955269296481909, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
   m_PrefabInstance: {fileID: 8911664675592864550}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8275579801287333996 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 681262033676344138, guid: 2e827fdce2c471149bdb341e50f0af49, type: 3}
+  m_PrefabInstance: {fileID: 8911664675592864550}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3526873291095825912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8275579801287333996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5131383c4f1ec34f9d520224e7550ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MFPS.Addon.Customizer.bl_MultiCamoRenders
+  renders:
+  - MeshRender: {fileID: 4131042728047839672}
+    MaterialIndex: 0
+  - MeshRender: {fileID: 7448490397666993491}
+    MaterialIndex: 0
+  - MeshRender: {fileID: 2746661069950245850}
+    MaterialIndex: 0

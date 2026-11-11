@@ -290,6 +290,72 @@ MonoBehaviour:
       Camo: {fileID: 2100000, guid: e4f57f9a2c11456458d9a1ca65fbe24d, type: 2}
       OverridePreview: {fileID: 0}
       ofWeaponID: 5
+    - Name: Camo 1
+      GlobalID: 8
+      ID: 1
+      Camo: {fileID: 2100000, guid: fa1eac874a721a948a2eb60a5bb42a43, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 07105d54a37a1594cb8a664c701f24ac, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 2
+      GlobalID: 9
+      ID: 2
+      Camo: {fileID: 2100000, guid: bc8fcf40f2390704fbbf3fac8fee62f1, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 7e5d0c8d7ceb822489b544847c3b34c7, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 3
+      GlobalID: 10
+      ID: 3
+      Camo: {fileID: 2100000, guid: a897ac7a7fed5064e9872668d0b7ba29, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 9af00ab805beab840a14f93aa47665d8, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 4
+      GlobalID: 11
+      ID: 4
+      Camo: {fileID: 2100000, guid: 3cd8339d94441cd49a2105ef471c2524, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 727a1e44d7fa6a04ebd4cf8bd084c68b, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 5
+      GlobalID: 12
+      ID: 5
+      Camo: {fileID: 2100000, guid: ca3d7c5496d085c4dbd94747387f975d, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 91f29ff029ddfd442993d8b0dbed06ed, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 6
+      GlobalID: 13
+      ID: 6
+      Camo: {fileID: 2100000, guid: e21495f3384ed1a41920b63c6152d499, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 7
+      GlobalID: 14
+      ID: 7
+      Camo: {fileID: 2100000, guid: 0477d96817dc3da4cb96ecd5d2bef97b, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 0cc58fe581a33424a86e204d6042234e, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 8
+      GlobalID: 15
+      ID: 8
+      Camo: {fileID: 2100000, guid: a0d60ae6d5ff72e48967344c7deea4b3, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b722c9ebcaa39ac4b9e9475edc25a836, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 9
+      GlobalID: 16
+      ID: 9
+      Camo: {fileID: 2100000, guid: 95af7b79641793d49849ec1878da06b8, type: 2}
+      OverridePreview: {fileID: 2800000, guid: d927a48c4fc7d244796e540c2cfa917c, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 11
+      GlobalID: 17
+      ID: 10
+      Camo: {fileID: 2100000, guid: 3e589e0a0fc53e240b65363da185a8ce, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 826ef34769b16ef4597a5de848c643b2, type: 3}
+      ofWeaponID: 5
+    - Name: Camo 12
+      GlobalID: 18
+      ID: 11
+      Camo: {fileID: 2100000, guid: 28599e4c709f5d54aa2b758c929cde55, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b80903e4c279ce144aab41d514959d80, type: 3}
+      ofWeaponID: 5
     Attachments:
       Suppressers: []
       Sights: []
@@ -303,6 +369,72 @@ MonoBehaviour:
       ID: 0
       Camo: {fileID: 2100000, guid: bfd3589ec5666ce408c56b12b635b6f2, type: 2}
       OverridePreview: {fileID: 0}
+      ofWeaponID: 6
+    - Name: Camo 1
+      GlobalID: 8
+      ID: 1
+      Camo: {fileID: 2100000, guid: b72b7c072efb7fd4e895b21150c8591e, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 07105d54a37a1594cb8a664c701f24ac, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 2
+      GlobalID: 9
+      ID: 2
+      Camo: {fileID: 2100000, guid: 61870437020d81b42949309a2cfafa24, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 7e5d0c8d7ceb822489b544847c3b34c7, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 3
+      GlobalID: 10
+      ID: 3
+      Camo: {fileID: 2100000, guid: 55c61c09e4aa36e4a93634e2f158fb79, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 9af00ab805beab840a14f93aa47665d8, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 4
+      GlobalID: 11
+      ID: 4
+      Camo: {fileID: 2100000, guid: 91b68854aedbc8d4da7919d8c24fa69c, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 727a1e44d7fa6a04ebd4cf8bd084c68b, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 5
+      GlobalID: 12
+      ID: 5
+      Camo: {fileID: 2100000, guid: 8222031e313898d4688499538478e9ef, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 91f29ff029ddfd442993d8b0dbed06ed, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 6
+      GlobalID: 13
+      ID: 6
+      Camo: {fileID: 2100000, guid: 51ccdc53a616e2944923cf47d5030467, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 7
+      GlobalID: 14
+      ID: 7
+      Camo: {fileID: 2100000, guid: 379b4cad80857694a9ba703bd6be5d54, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 0cc58fe581a33424a86e204d6042234e, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 8
+      GlobalID: 15
+      ID: 8
+      Camo: {fileID: 2100000, guid: 391b1a226b2a8ea44878434cf098bfbc, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b722c9ebcaa39ac4b9e9475edc25a836, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 9
+      GlobalID: 16
+      ID: 9
+      Camo: {fileID: 2100000, guid: 5b6121e863fa8144eb20720c0bebc98f, type: 2}
+      OverridePreview: {fileID: 2800000, guid: d927a48c4fc7d244796e540c2cfa917c, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 11
+      GlobalID: 17
+      ID: 10
+      Camo: {fileID: 2100000, guid: ee93f193ed9e52f4f80ba431264006cd, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 826ef34769b16ef4597a5de848c643b2, type: 3}
+      ofWeaponID: 6
+    - Name: Camo 12
+      GlobalID: 18
+      ID: 11
+      Camo: {fileID: 2100000, guid: 9726845e27c90164ab5b19adbac530dc, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b80903e4c279ce144aab41d514959d80, type: 3}
       ofWeaponID: 6
     Attachments:
       Suppressers: []
@@ -318,6 +450,72 @@ MonoBehaviour:
       Camo: {fileID: 2100000, guid: ea604a325e910eb4d8d21a3b345d9d3d, type: 2}
       OverridePreview: {fileID: 0}
       ofWeaponID: 7
+    - Name: Camo 1
+      GlobalID: 8
+      ID: 1
+      Camo: {fileID: 2100000, guid: 29ff80c13729cdb418e247548467f33d, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 07105d54a37a1594cb8a664c701f24ac, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 2
+      GlobalID: 9
+      ID: 2
+      Camo: {fileID: 2100000, guid: fb3ec24e4ac016b41bb6612e44503923, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 7e5d0c8d7ceb822489b544847c3b34c7, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 3
+      GlobalID: 10
+      ID: 3
+      Camo: {fileID: 2100000, guid: 32f35cf759d443947991f1c1f34cb5d4, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 9af00ab805beab840a14f93aa47665d8, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 4
+      GlobalID: 11
+      ID: 4
+      Camo: {fileID: 2100000, guid: 4b986f4b6e2757845ac904b43dd20b92, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 727a1e44d7fa6a04ebd4cf8bd084c68b, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 5
+      GlobalID: 12
+      ID: 5
+      Camo: {fileID: 2100000, guid: 7010d3858c8aaae45b2fdeca1f866890, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 91f29ff029ddfd442993d8b0dbed06ed, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 6
+      GlobalID: 13
+      ID: 6
+      Camo: {fileID: 2100000, guid: f0ead80a62494f34e9af02ca9c6ecbe5, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 7
+      GlobalID: 14
+      ID: 7
+      Camo: {fileID: 2100000, guid: c35bb0471de5770468a4dc943f092d35, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 0cc58fe581a33424a86e204d6042234e, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 8
+      GlobalID: 15
+      ID: 8
+      Camo: {fileID: 2100000, guid: 3fc21dc03fb9de74697b7298c5f42e93, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b722c9ebcaa39ac4b9e9475edc25a836, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 9
+      GlobalID: 16
+      ID: 9
+      Camo: {fileID: 2100000, guid: a548df371ad2d354e8f9c73ab8c604b6, type: 2}
+      OverridePreview: {fileID: 2800000, guid: d927a48c4fc7d244796e540c2cfa917c, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 11
+      GlobalID: 17
+      ID: 10
+      Camo: {fileID: 2100000, guid: 45c0215cb3c6b6d47b2144bd064088f2, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 826ef34769b16ef4597a5de848c643b2, type: 3}
+      ofWeaponID: 7
+    - Name: Camo 12
+      GlobalID: 18
+      ID: 11
+      Camo: {fileID: 2100000, guid: fce1b04190033754ab6d25b118cdcc58, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b80903e4c279ce144aab41d514959d80, type: 3}
+      ofWeaponID: 7
     Attachments:
       Suppressers: []
       Sights: []
@@ -332,6 +530,72 @@ MonoBehaviour:
       Camo: {fileID: 2100000, guid: 7c86d32bfc9e0c141be2746f11517d0f, type: 2}
       OverridePreview: {fileID: 0}
       ofWeaponID: 8
+    - Name: Camo 1
+      GlobalID: 8
+      ID: 1
+      Camo: {fileID: 2100000, guid: 1ddc2800f9ab05441b443aa44184b4ae, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 07105d54a37a1594cb8a664c701f24ac, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 2
+      GlobalID: 9
+      ID: 2
+      Camo: {fileID: 2100000, guid: dc130ac7f8d731b47af0450379195ef1, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 7e5d0c8d7ceb822489b544847c3b34c7, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 3
+      GlobalID: 10
+      ID: 3
+      Camo: {fileID: 2100000, guid: b8d21aab648f8d04284cfef532496838, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 9af00ab805beab840a14f93aa47665d8, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 4
+      GlobalID: 11
+      ID: 4
+      Camo: {fileID: 2100000, guid: 6ac4b8942de0e9141bd42db4799f2c0b, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 727a1e44d7fa6a04ebd4cf8bd084c68b, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 5
+      GlobalID: 12
+      ID: 5
+      Camo: {fileID: 2100000, guid: 2f2ae608e5425a4499b191b21c35e442, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 91f29ff029ddfd442993d8b0dbed06ed, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 6
+      GlobalID: 13
+      ID: 6
+      Camo: {fileID: 2100000, guid: d8e79e2bc79d3784fa95b6b2687bec42, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 7
+      GlobalID: 14
+      ID: 7
+      Camo: {fileID: 2100000, guid: de3c4952fb7e2fa4ea5f8540d976edf0, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 0cc58fe581a33424a86e204d6042234e, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 8
+      GlobalID: 15
+      ID: 8
+      Camo: {fileID: 2100000, guid: 4fe838b0a0deb04448b5c72a5727e216, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b722c9ebcaa39ac4b9e9475edc25a836, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 9
+      GlobalID: 16
+      ID: 9
+      Camo: {fileID: 2100000, guid: df9dd5e815a684f4caa62a26764e67d5, type: 2}
+      OverridePreview: {fileID: 2800000, guid: d927a48c4fc7d244796e540c2cfa917c, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 11
+      GlobalID: 17
+      ID: 10
+      Camo: {fileID: 2100000, guid: d5b03844f8ae16043b0fd6d32ac5bdc8, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 826ef34769b16ef4597a5de848c643b2, type: 3}
+      ofWeaponID: 8
+    - Name: Camo 12
+      GlobalID: 18
+      ID: 11
+      Camo: {fileID: 2100000, guid: 2e2a4f0042c4b1d409b1eacea3153f54, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b80903e4c279ce144aab41d514959d80, type: 3}
+      ofWeaponID: 8
     Attachments:
       Suppressers: []
       Sights: []
@@ -345,6 +609,72 @@ MonoBehaviour:
       ID: 0
       Camo: {fileID: 2100000, guid: 0cf8fb1b9bf49884a86d0911b45b105f, type: 2}
       OverridePreview: {fileID: 0}
+      ofWeaponID: 9
+    - Name: Camo 1
+      GlobalID: 8
+      ID: 1
+      Camo: {fileID: 2100000, guid: f413c1134771b6e43891530badf744d8, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 07105d54a37a1594cb8a664c701f24ac, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 2
+      GlobalID: 9
+      ID: 2
+      Camo: {fileID: 2100000, guid: a28ee6c2aa67b6d48b4c28a2bf0111d0, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 7e5d0c8d7ceb822489b544847c3b34c7, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 3
+      GlobalID: 10
+      ID: 3
+      Camo: {fileID: 2100000, guid: d2bf0eb63a85e3d4aba28a7553bd3b8c, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 9af00ab805beab840a14f93aa47665d8, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 4
+      GlobalID: 11
+      ID: 4
+      Camo: {fileID: 2100000, guid: 9d41ed92ac77a32479e9d71d223cf8e6, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 727a1e44d7fa6a04ebd4cf8bd084c68b, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 5
+      GlobalID: 12
+      ID: 5
+      Camo: {fileID: 2100000, guid: f4b6cba3c007ac441bc494b4670410d2, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 91f29ff029ddfd442993d8b0dbed06ed, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 6
+      GlobalID: 13
+      ID: 6
+      Camo: {fileID: 2100000, guid: bb231f2354361ad42aaf9039f0f01624, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b4f145bed626f424fa8d71805c3616c2, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 7
+      GlobalID: 14
+      ID: 7
+      Camo: {fileID: 2100000, guid: 92d1fa4a54f42a5499cc7fab9ed4c80f, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 0cc58fe581a33424a86e204d6042234e, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 8
+      GlobalID: 15
+      ID: 8
+      Camo: {fileID: 2100000, guid: e8103e57a808edd4090e39f3bb6bcf3f, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b722c9ebcaa39ac4b9e9475edc25a836, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 9
+      GlobalID: 16
+      ID: 9
+      Camo: {fileID: 2100000, guid: 8d1fb1837cf6bae4c86c957bc3bd7a48, type: 2}
+      OverridePreview: {fileID: 2800000, guid: d927a48c4fc7d244796e540c2cfa917c, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 11
+      GlobalID: 17
+      ID: 10
+      Camo: {fileID: 2100000, guid: 22ea6663510ad1843a4b984d9c09de1c, type: 2}
+      OverridePreview: {fileID: 2800000, guid: 826ef34769b16ef4597a5de848c643b2, type: 3}
+      ofWeaponID: 9
+    - Name: Camo 12
+      GlobalID: 18
+      ID: 11
+      Camo: {fileID: 2100000, guid: f1f3db09cb3ef684c997f48054126369, type: 2}
+      OverridePreview: {fileID: 2800000, guid: b80903e4c279ce144aab41d514959d80, type: 3}
       ofWeaponID: 9
     Attachments:
       Suppressers: []
@@ -422,6 +752,105 @@ MonoBehaviour:
       ItemType: 1
       Price: 100
       UnlockAtLevel: 35
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 1
+    Icon: {fileID: 21300000, guid: 0cd6376354ab54b4a89ab7e235262b49, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 2
+    Icon: {fileID: 21300000, guid: 2d48b4319d0cd1e489bc0c5e64c68cbc, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 3
+    Icon: {fileID: 21300000, guid: 95698941b34e35f4f8311b9e8413cb67, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 4
+    Icon: {fileID: 21300000, guid: 2aac5972113d58d4ca44043ea4013be3, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 5
+    Icon: {fileID: 21300000, guid: 30405eb96666c8444ad84b7b2256fa7d, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 6
+    Icon: {fileID: 21300000, guid: 37b2c0bbc72d9e44cbb7e19c872f1839, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 7
+    Icon: {fileID: 21300000, guid: e5e71bc78c407a24ab8765a53b7bed0b, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 8
+    Icon: {fileID: 21300000, guid: e76f8387ac8820149ae98ac2902411ab, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 9
+    Icon: {fileID: 21300000, guid: e139ea6aba6a59148b0b65cb7847ac61, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 11
+    Icon: {fileID: 21300000, guid: 2120309b3b5c45448924b73ac5d6b8d7, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
+      NoAllowedCoins: 
+    ItemID: 0
+  - Name: Camo 12
+    Icon: {fileID: 21300000, guid: 884b3b748da05d14db14f75f038aa92a, type: 2}
+    Unlockability:
+      UnlockMethod: 0
+      ItemType: 1
+      Price: 0
+      UnlockAtLevel: 0
       NoAllowedCoins: 
     ItemID: 0
   returnToLobbyAfterSave: 0

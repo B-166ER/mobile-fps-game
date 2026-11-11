@@ -2191,6 +2191,7 @@ GameObject:
   - component: {fileID: 319776440450946427}
   - component: {fileID: 3383113877080959027}
   - component: {fileID: 754877166508320049}
+  - component: {fileID: 4507158456725417302}
   m_Layer: 0
   m_Name: HandleUnsafe
   m_TagString: Untagged
@@ -2271,6 +2272,25 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &4507158456725417302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8175573040874064064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5131383c4f1ec34f9d520224e7550ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MFPS.Addon.Customizer.bl_MultiCamoRenders
+  renders:
+  - MeshRender: {fileID: 754877166508320049}
+    MaterialIndex: 0
+  - MeshRender: {fileID: 7455562509472377238}
+    MaterialIndex: 0
+  - MeshRender: {fileID: 2849688579253209286}
+    MaterialIndex: 0
 --- !u!1 &8261186013714003195
 GameObject:
   m_ObjectHideFlags: 0
