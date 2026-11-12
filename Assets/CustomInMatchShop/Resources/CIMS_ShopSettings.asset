@@ -19,3 +19,4 @@ MonoBehaviour:
   cartFallbackAnchorMax: {x: 1, y: 0}
   cartFallbackAnchoredPosition: {x: -90, y: 32}
   cartFallbackSize: {x: 56, y: 56}
+  selectorCountFont: {fileID: 11400000, guid: aef6d07b6f4e2534280ef0a3947115aa, type: 2}

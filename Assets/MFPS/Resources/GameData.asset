@@ -18,17 +18,11 @@ MonoBehaviour:
     Name: RoomUI
     Path: Assets/MFPS/Scenes/RoomUI.unity
   AllScenes:
-  - ShowName: Guanaco Desert
-    m_Scene: {fileID: 102900000, guid: 7b433244bb0354246a7c6a8c682e5441, type: 3}
-    RealSceneName: ExampleLevel
-    Path: Assets/MFPS/Scenes/ExampleLevel.unity
-    Preview: {fileID: 21300000, guid: 25fb9a33aa9a85941872ba986282f5fb, type: 3}
-    NoAllowedGameModes: 
   - ShowName: Thorba
     m_Scene: {fileID: 102900000, guid: 48208a599729d45499a5620ca931e538, type: 3}
     RealSceneName: Thorba
     Path: Assets/Thorba/Thorba.unity
-    Preview: {fileID: 21300000, guid: 482f65b4adfd2e04a8686800e24df620, type: 3}
+    Preview: {fileID: 21300000, guid: 25fb9a33aa9a85941872ba986282f5fb, type: 3}
     NoAllowedGameModes: 
   AllWeapons:
   - Name: Rifle
@@ -465,7 +459,7 @@ MonoBehaviour:
     timeLimits: 8403000058020000b00400002c010000
   - ModeName: Demolition
     gameMode: 8
-    isEnabled: 0
+    isEnabled: 1
     isTeamMode: 1
     supportBots: 0
     AutoTeamSelection: 1

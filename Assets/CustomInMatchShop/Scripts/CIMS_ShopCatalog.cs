@@ -11,6 +11,8 @@ namespace CustomInMatchShop
         public int price;
         public CIMS_ShopCategory category;
         public Sprite iconOverride;
+        [Tooltip("Max bought copies of this grenade type (spawn freebie does not count).")]
+        public int maxCarry = 1;
     }
 
     [CreateAssetMenu(fileName = "CIMS_ShopCatalog", menuName = "Custom In-Match Shop/Catalog")]

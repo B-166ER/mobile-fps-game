@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lovatto Studio | LovattoDoc</title>
+  <link rel="stylesheet" href="https://www.lovattostudio.com/files/css/lovatto-doc.css" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism-themes/1.9.0/prism-atom-dark.min.css" rel="stylesheet" />
+</head>
+<body>
+<header class="header">
+<button id="menu-toggle" class="menu-toggle">☰</button>
+<button id="mobile-menu-toggle" class="mobile-menu-toggle">⋯</button>
+  <div class="header-left">
+    <span class="brand">Lovatto Studio</span>
+  </div>
+ <nav class="header-nav" id="header-nav">
+    
+  </nav>
+  <div class="header-search">
+    <div class="search-box">
+      <svg class="svg-icon" style="mask-image:url(https://ka-p.fontawesome.com/releases/v6.6.0/svgs/regular/magnifying-glass.svg?v=2&amp;token=a463935e93);"></svg>
+      <input id="search-box" type="text" placeholder="Search...">
+    </div>
+<div id="search-results"></div>
+  </div>
+</header>
+  <div class="doc-root">
+<aside class="toc"></aside>
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <ul><li><a href="#id-integration">Integration</a></li><li><a href="#id-bomb-zones">Bomb Zones</a></li><li><a href="#id-replace-bomb-model">Replace Bomb Model</a></li><li><a href="#id-ui-customization">UI Customization</a></li><li><a href="#id-game-mode-settings">Game Mode Settings</a></li></ul>
+      </nav>
+      <div class="sidebar-footer">Powered by LovattoDoc</div>
+    </aside>
+
+    <main class="main-content">
+      <article class="doc-body">
+        <section id="id-integration" data-title="Integration" class="content-section">
+<h4>Integration</h4>
+<p><strong><h2>Automated Integration (Recommended)</h2></strong><br><br>Demolition integration is automated. Open the integration wizard and run it for each map scene where you want to support this game mode.</p>
+<pre><code class="language-csharp"><color=#4EC9B0>MFPS</color>/<color=#4EC9B0>Addons</color>/<color=#4EC9B0>Game</color> <color=#4EC9B0>Mode</color>/<color=#4EC9B0>Demolition</color>/<color=#4EC9B0>Integration</color></code></pre>
+<hr class="separator">
+<p><strong><h2>Manual Integration (Alternative)</h2></strong><br><br>If you prefer manual setup, open each target map scene and drag this prefab into the hierarchy:</p>
+<pre><code class="language-csharp"><color=#4EC9B0>Assets</color>/<color=#4EC9B0>Addons</color>/<color=#4EC9B0>GameModes</color>/<color=#4EC9B0>Demolition</color>/<color=#4EC9B0>Content</color>/<color=#4EC9B0>Prefabs</color>/<color=#4EC9B0>Demolition</color>.<color=#9CDCFE>prefab</color></code></pre>
+<p>Manual setup works, but the integration wizard is safer because it also handles required game mode registration automatically.</p>
+</section>
+<section id="id-bomb-zones" data-title="Bomb Zones" class="content-section">
+<h4>Bomb Zones</h4>
+<p>After integration, configure the planting zones in each map scene.<br><br>The bomb zones are children of the integrated Demolition hierarchy at:</p>
+<pre><code class="language-csharp"><color=#4EC9B0>Required</color>/<color=#4EC9B0>GameModes</color>/<color=#4EC9B0>Demolition</color>/<color=#4EC9B0>Content</color>/<color=#4EC9B0>Bomb</color> <color=#4EC9B0>Zones</color>/*</code></pre>
+<p>There are two zones by default, but you can remove them or add as many zones as you need.</p>
+<img src="https://www.lovattostudio.com/documentations/mfps2/editor/demolition/img-1.png" class="doc-body zoom-img" style="text-align:left;" loading="lazy" />
+<hr class="separator">
+<h2>Placement Guidelines</h2>
+<div class="info-box">
+  <div class="label">ZoneName (per zone)</div>
+  <div class="description">
+   Each zone has a ZoneName value (for example A or B). This is shown in HUD and announcements when the bomb is planted.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">Strategic Positioning</div>
+  <div class="description">
+   Place zones in tactically meaningful positions with multiple attack and defense routes.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">Collider Size</div>
+  <div class="description">
+   Tune each zone collider so entering/leaving feels fair. Too small makes planting frustrating, too large removes precision.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">Line of Sight</div>
+  <div class="description">
+   Avoid fully exposed spots with no counterplay and avoid unreachable corners.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">Map-by-Map Validation</div>
+  <div class="description">
+   Playtest each zone for attack timing, defender retake viability, and spawn-to-site travel time.
+  </div>
+</div>
+</section>
+<section id="id-replace-bomb-model" data-title="Replace Bomb Model" class="content-section">
+<h4>Replace Bomb Model</h4>
+<p>To replace the bomb with your own custom model, edit the model child in the Demolition prefab hierarchy at:</p>
+<pre><code class="language-csharp"><color=#4EC9B0>Demolition</color>/<color=#4EC9B0>Content</color>/<color=#4EC9B0>Bomb</color>/<color=#4EC9B0>Model</color> [<color=#4EC9B0>DM</color>]/<color=#4EC9B0>C4</color> (<color=#4EC9B0>Replace</color> <color=#4EC9B0>This</color>)</code></pre>
+<p>The object named <strong>C4 (Replace This)</strong> is the default reference model. Replace it with your custom mesh/model and use the default C4 transform as reference for initial alignment.</p>
+<hr class="separator">
+<h2>Alignment Workflow</h2>
+<div class="info-box">
+  <div class="label">1) Replace Mesh/Model</div>
+  <div class="description">
+   Swap only the visual model first. Keep parent hierarchy and gameplay scripts unchanged.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">2) Match Pivot Orientation</div>
+  <div class="description">
+   Align your custom model pivot/orientation to match the original C4 as closely as possible.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">3) Test Plant/Drop Pose</div>
+  <div class="description">
+   Run in Play Mode and verify plant placement and dropped bomb readability from gameplay camera angles.
+  </div>
+</div>
+<hr class="separator">
+<h2>Carrier Hand Position Tuning</h2>
+<p>If your new model has a different shape/size, update the carry offsets in:</p>
+<pre><code class="language-csharp"><color=#9CDCFE>bl_DemolitionBomb</color> > <color=#4EC9B0>OnCarrierPosition</color></code></pre>
+<pre><code class="language-csharp"><color=#9CDCFE>bl_DemolitionBomb</color> > <color=#4EC9B0>OnCarrierRotation</color></code></pre>
+<p>Tune both values until the bomb sits naturally in first/third person and does not clip through hands or weapon rigs.</p>
+</section>
+<section id="id-ui-customization" data-title="UI Customization" class="content-section">
+<h4>UI Customization</h4>
+<p>All Demolition-specific UI is contained in the canvas inside the Demolition prefab:</p>
+<pre><code class="language-csharp"><color=#4EC9B0>Demolition</color>/<color=#4EC9B0>Content</color>/<color=#4EC9B0>Canvas</color>/*</code></pre>
+<p>This includes site/plant/defuse related HUD elements and round-mode specific visual prompts.</p>
+<hr class="separator">
+<h2>Safe UI Customization Rules</h2>
+<div class="info-box">
+  <div class="label">Edit Visuals, Keep Bindings</div>
+  <div class="description">
+   You can freely change fonts, colors, sprites, layout groups, and anchors. Keep object names and script references that drive runtime updates.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">Do Not Remove Core Controllers</div>
+  <div class="description">
+   Avoid deleting root UI controllers unless you also update the linked references in bl_DemolitionUI and Demolition prefab bindings.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">Use Prefab Overrides Carefully</div>
+  <div class="description">
+   Apply overrides intentionally so future addon updates do not accidentally wipe your UI changes.
+  </div>
+</div>
+<hr class="separator">
+<h2>Recommended UI Checks</h2>
+<p>After changing UI, validate on multiple resolutions/aspect ratios and check the full round loop: pregame, round start countdown, plant, defuse, and round end states.</p>
+</section>
+<section id="id-game-mode-settings" data-title="Game Mode Settings" class="content-section">
+<h4>Game Mode Settings</h4>
+<p>These are the main adjustable inspector settings used by the Demolition game mode and what each one does.</p>
+<h2>bl_Demolition (Core)</h2>
+<div class="info-box">
+  <div class="label">DetonationTime</div>
+  <div class="description">
+   Seconds from successful plant until explosion.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">plantDuration</div>
+  <div class="description">
+   Seconds required to complete bomb planting while holding input.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">defuseDuration</div>
+  <div class="description">
+   Seconds required to complete bomb defuse while holding input.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">terroristsTeam</div>
+  <div class="description">
+   Defines which team is attacker/planter. Defender team is computed automatically as the opposite team.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">terroristWinRequire</div>
+  <div class="description">
+   Round-end rule when a team is eliminated. DefuseBomb keeps round alive while bomb is planted, KillAllEnemysOrDefuse allows elimination-based end.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">bombAssignMethod</div>
+  <div class="description">
+   AutomaticallyRandom selects a random attacker as carrier at round start. PlayerPicked uses pickup flow.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">bombFPArms</div>
+  <div class="description">
+   Optional first-person arms object shown during plant interaction.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">FinishRoundWait</div>
+  <div class="description">
+   Legacy field currently not driving round transition timing. Round intermission uses time manager settings.
+  </div>
+</div>
+<hr class="separator">
+<h2>bl_DemolitionTimeManager (Round Flow)</h2>
+<div class="info-box">
+  <div class="label">pregameDuration</div>
+  <div class="description">
+   Pregame waiting duration before first round starts.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">roundStartCountdown</div>
+  <div class="description">
+   Countdown before the round goes live.
+  </div>
+</div>
+<div class="info-box">
+  <div class="label">roundEndDuration</div>
+  <div class="description">
+   Delay between rounds after a winner is decided.
+  </div>
+</div>
+<hr class="separator">
+<h2>bl_DemolitionBombZone (Per Zone)</h2>
+<div class="info-box">
+  <div class="label">ZoneName</div>
+  <div class="description">
+   Human-readable zone identifier shown when the bomb is planted in that zone.
+  </div>
+</div>
+<hr class="separator">
+<h2>Suggested Competitive Baseline</h2>
+<p>For Counter-Strike-like pacing, a good starting point is:<br>- DetonationTime: 35 to 45<br>- plantDuration: 3 to 4<br>- defuseDuration: 5 to 7<br>Then iterate based on map size and average engagement distance.</p>
+</section>
+
+      </article>
+    </main>
+    <aside class="tocr"></aside>
+  </div>
+<div class="zoom-popup" id="zoom-popup"></div>
+<div id="tooltip-popup" class="tooltip-popup"></div>
+    <script src="https://www.lovattostudio.com/files/js/lovatto-doc.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.9.0/prism.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs@1.9.0/components/prism-csharp.min.js"></script>
+</body>
+</html>

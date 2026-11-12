@@ -23,6 +23,8 @@ namespace CustomInMatchShop.Editor
             if (settings.startingMoney <= 0) settings.startingMoney = 5000;
             if (settings.killReward <= 0) settings.killReward = 1000;
             if (settings.buyWindowSeconds <= 0) settings.buyWindowSeconds = 90f;
+            if (settings.maxThrowablesTotal <= 0) settings.maxThrowablesTotal = 4;
+            if (settings.freeSpawnGrenadeCount <= 0) settings.freeSpawnGrenadeCount = 1;
 
             var catalog = LoadOrCreate<CIMS_ShopCatalog>(CatalogPath);
             catalog.entries.Clear();
@@ -46,12 +48,17 @@ namespace CustomInMatchShop.Editor
                         continue;
                 }
 
+                int maxCarry = 1;
+                if (info.Type == GunType.Grenade && info.Name != null && info.Name.IndexOf("Flash", System.StringComparison.OrdinalIgnoreCase) >= 0)
+                    maxCarry = 2;
+
                 catalog.entries.Add(new CIMS_CatalogEntry
                 {
                     gunId = i,
                     price = DefaultPrice(info.Type),
                     category = MapCategory(info.Type),
                     iconOverride = null,
+                    maxCarry = info.Type == GunType.Grenade ? maxCarry : 1,
                 });
             }
 
@@ -120,6 +127,9 @@ namespace CustomInMatchShop.Editor
             resSettings.cartFallbackAnchorMax = settings.cartFallbackAnchorMax;
             resSettings.cartFallbackAnchoredPosition = settings.cartFallbackAnchoredPosition;
             resSettings.cartFallbackSize = settings.cartFallbackSize;
+            resSettings.maxThrowablesTotal = settings.maxThrowablesTotal;
+            resSettings.freeSpawnGrenadeCount = settings.freeSpawnGrenadeCount;
+            resSettings.selectorOffsetFromWeaponSwitcher = settings.selectorOffsetFromWeaponSwitcher;
 
             var resCatalog = LoadOrCreate<CIMS_ShopCatalog>(ResourcesCatalogPath);
             resCatalog.entries = new List<CIMS_CatalogEntry>(catalog.entries);

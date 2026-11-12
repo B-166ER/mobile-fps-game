@@ -36,5 +36,18 @@ namespace CustomInMatchShop
         public Vector2 cartFallbackAnchorMax = new Vector2(1f, 0f);
         public Vector2 cartFallbackAnchoredPosition = new Vector2(-90f, 32f);
         public Vector2 cartFallbackSize = new Vector2(56f, 56f);
+
+        [Header("Throwables (CS-style grenades)")]
+        public int maxThrowablesTotal = 4;
+        public int freeSpawnGrenadeCount = 1;
+        [Tooltip("Offset from the HUD WeaponSwitcher (same anchors/pivot).")]
+        public Vector2 selectorOffsetFromWeaponSwitcher = new Vector2(-91.5f, 100.7f);
+
+        [Header("Throwable selector count label")]
+        public TMPro.TMP_FontAsset selectorCountFont;
+        public float selectorCountFontSize = 14f;
+        public Vector2 selectorCountAnchor = new Vector2(0.5f, 0.88f);
+        public Vector2 selectorCountOffset = new Vector2(0f, -3.5f);
+        public Vector2 selectorCountSize = new Vector2(48f, 13.76f);
     }
 }

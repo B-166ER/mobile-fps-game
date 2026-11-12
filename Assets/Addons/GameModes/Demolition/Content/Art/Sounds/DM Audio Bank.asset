@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c311fd21bf7c334690a170bd037a39a, type: 3}
+  m_Name: DM Audio Bank
+  m_EditorClassIdentifier: 
+  AudioBank:
+  - Name: bomb planted
+    Clip: {fileID: 8300000, guid: d6b6487898bc0a0409710975e1de71bd, type: 3}
+    Volume: 1
+    SpacialAudio: 0
+    Loop: 0
+    AudioMixerGroup: {fileID: 0}
+  - Name: planted loop
+    Clip: {fileID: 8300000, guid: abaf944843128b84aa31dcd8d1d148d2, type: 3}
+    Volume: 0.763
+    SpacialAudio: 0
+    Loop: 1
+    AudioMixerGroup: {fileID: 0}
+  - Name: bomb defuse
+    Clip: {fileID: 8300000, guid: 9f84f4f5c93b86f4ea9bcbeae072eef7, type: 3}
+    Volume: 1
+    SpacialAudio: 0
+    Loop: 0
+    AudioMixerGroup: {fileID: 0}
+  - Name: bomb connect
+    Clip: {fileID: 8300000, guid: 2c853841d2b203447afeaf172eecdc75, type: 3}
+    Volume: 1
+    SpacialAudio: 1
+    Loop: 0
+    AudioMixerGroup: {fileID: 0}

@@ -10,12 +10,15 @@ namespace CustomInMatchShop
         CIMS_ShopCatalog catalog;
         CIMS_ShopUI shopUi;
         CIMS_CartButton cartButton;
+        CIMS_ThrowableInventory throwableInventory;
+        CIMS_ThrowableSelector throwableSelector;
 
         int wallet;
         float buyWindowEndTime = -1f;
         bool menuOpen;
         bool inputBlockedByShop;
         bool cursorWasLocked;
+        readonly System.Collections.Generic.List<Behaviour> pausedCursorGrabbers = new();
         bool roomWalletReset;
         string lastRoomKey = string.Empty;
         bool hasBuyZone;
@@ -31,6 +34,7 @@ namespace CustomInMatchShop
         public CIMS_ShopSettings Settings => settings;
         public CIMS_ShopCatalog Catalog => catalog;
         public bool IsMenuOpen => menuOpen;
+        public CIMS_ThrowableInventory Throwables => throwableInventory;
 
         void Awake()
         {
@@ -53,8 +57,12 @@ namespace CustomInMatchShop
 
             shopUi = gameObject.AddComponent<CIMS_ShopUI>();
             cartButton = gameObject.AddComponent<CIMS_CartButton>();
+            throwableInventory = gameObject.AddComponent<CIMS_ThrowableInventory>();
+            throwableSelector = gameObject.AddComponent<CIMS_ThrowableSelector>();
             shopUi.Initialize(this);
             cartButton.Initialize(this);
+            throwableInventory.Initialize(this);
+            throwableSelector.Initialize(this);
         }
 
         void OnEnable()
@@ -85,6 +93,13 @@ namespace CustomInMatchShop
         {
             if (settings == null) return;
 
+            // MFPS pause menu (Leave Room / Back) has priority: close the shop under it and leave the cursor free.
+            if (menuOpen && bl_PauseMenuBase.IsMenuOpen)
+            {
+                cursorWasLocked = false;
+                CloseMenu(setInput: true);
+            }
+
             if (menuOpen && !CanShop)
                 CloseMenu(setInput: true);
 
@@ -92,6 +107,11 @@ namespace CustomInMatchShop
                 cartButton?.SetVisible(false);
             else
                 cartButton?.SetVisible(bl_GameManager.IsLocalPlaying);
+
+            bool showThrowables = bl_GameManager.IsLocalPlaying &&
+                                  throwableInventory != null &&
+                                  throwableInventory.GetTotalCount() > 0;
+            throwableSelector?.SetVisible(showThrowables);
 
             if (CanShop && bl_GameManager.IsLocalPlaying && Input.GetKeyDown(KeyCode.B))
                 ToggleMenu();
@@ -118,6 +138,7 @@ namespace CustomInMatchShop
             buyWindowEndTime = -1f;
             hasBuyZone = false;
             cartButton?.SetVisible(false);
+            throwableSelector?.SetVisible(false);
         }
 
         void OnLocalKill(KillInfo info)
@@ -239,7 +260,7 @@ namespace CustomInMatchShop
 
         public void OpenMenu()
         {
-            if (!CanShop) return;
+            if (!CanShop || bl_PauseMenuBase.IsMenuOpen) return;
             menuOpen = true;
             BlockGameplayInput(true);
             shopUi.SetVisible(true);
@@ -265,7 +286,23 @@ namespace CustomInMatchShop
                 return false;
             }
 
-            if (!CIMS_WeaponPurchase.TryPurchase(entry, wallet, settings, out int newBalance))
+            int newBalance = wallet;
+            bool bought;
+            if (entry.category == CIMS_ShopCategory.Grenades)
+            {
+                if (throwableInventory == null)
+                {
+                    Debug.Log("[CIMS] Buy refused: throwable inventory not initialized.");
+                    return false;
+                }
+                bought = throwableInventory.TryPurchase(entry, ref newBalance);
+            }
+            else
+            {
+                bought = CIMS_WeaponPurchase.TryPurchase(entry, wallet, settings, out newBalance);
+            }
+
+            if (!bought)
                 return false;
 
             wallet = newBalance;
@@ -278,6 +315,44 @@ namespace CustomInMatchShop
             return bl_GameManager.Instance?.LocalPlayerReferences?.gunManager;
         }
 
+        // PC: keep the mouse free while the menu is open, even if another script re-locks it this frame.
+        void LateUpdate()
+        {
+            if (!menuOpen) return;
+            if (Cursor.lockState != CursorLockMode.None) Cursor.lockState = CursorLockMode.None;
+            if (!Cursor.visible) Cursor.visible = true;
+        }
+
+        // Scripts that lock the cursor on click (e.g. the Thorba walk-test controller) are paused while the menu is open.
+        static readonly string[] CursorGrabberTypes = { "Thorba.ThorbaWalker, Assembly-CSharp" };
+
+        void PauseCursorGrabbers(bool pause)
+        {
+            if (pause)
+            {
+                pausedCursorGrabbers.Clear();
+                foreach (var typeName in CursorGrabberTypes)
+                {
+                    var type = System.Type.GetType(typeName);
+                    if (type == null) continue;
+                    foreach (var obj in FindObjectsByType(type, FindObjectsSortMode.None))
+                    {
+                        if (obj is Behaviour b && b.enabled)
+                        {
+                            b.enabled = false;
+                            pausedCursorGrabbers.Add(b);
+                        }
+                    }
+                }
+            }
+            else
+            {
+                foreach (var b in pausedCursorGrabbers)
+                    if (b != null) b.enabled = true;
+                pausedCursorGrabbers.Clear();
+            }
+        }
+
         void BlockGameplayInput(bool block)
         {
             if (block && !inputBlockedByShop)
@@ -288,12 +363,14 @@ namespace CustomInMatchShop
                 // PC/editor: a locked cursor sends every click to screen centre, so the cards can't be clicked.
                 cursorWasLocked = Cursor.lockState == CursorLockMode.Locked;
                 bl_UtilityHelper.LockCursor(false);
+                PauseCursorGrabbers(true);
             }
             else if (!block && inputBlockedByShop)
             {
                 inputBlockedByShop = false;
                 bl_GameData.isChatting = false;
                 bl_GameInput.InputFocus = MFPSInputFocus.Player;
+                PauseCursorGrabbers(false);
                 if (cursorWasLocked && bl_GameManager.IsLocalPlaying)
                     bl_UtilityHelper.LockCursor(true);
                 cursorWasLocked = false;

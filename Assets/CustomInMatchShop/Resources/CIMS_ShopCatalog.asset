@@ -17,35 +17,44 @@ MonoBehaviour:
     price: 2700
     category: 2
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 1
     price: 300
     category: 0
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 2
     price: 1700
     category: 1
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 3
     price: 300
     category: 3
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 4
     price: 4750
     category: 2
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 6
     price: 300
     category: 3
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 7
     price: 5200
     category: 1
     iconOverride: {fileID: 0}
+    maxCarry: 1
   - gunId: 8
     price: 300
     category: 3
     iconOverride: {fileID: 0}
+    maxCarry: 2
   - gunId: 9
     price: 2700
     category: 2
     iconOverride: {fileID: 0}
+    maxCarry: 1

@@ -44,12 +44,10 @@ namespace CustomInMatchShop
             if (previous != null && previous != weapon && !replacingHeldSlot)
                 previous.gameObject.SetActive(false);
 
-            weapon.Setup(initial: true);
             if (weapon.Info.Type == GunType.Grenade)
-            {
-                weapon.bulletsLeft = 1;
-                weapon.RemainingClips = weapon.numberOfClips;
-            }
+                return Fail("grenades use CIMS_ThrowableInventory");
+
+            weapon.Setup(initial: true);
 
             if (replacingHeldSlot)
             {

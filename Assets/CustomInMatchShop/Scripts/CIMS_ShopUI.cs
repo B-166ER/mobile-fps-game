@@ -18,6 +18,9 @@ namespace CustomInMatchShop
         TextMeshProUGUI timerLabel;
         readonly List<CIMS_CardBinding> cards = new();
 
+        static readonly Color OwnedFill = new Color(0.17f, 0.47f, 0.22f, 0.95f);
+        static readonly Color DefaultFill = new Color(0.20f, 0.20f, 0.21f, 0.92f);
+
         struct CIMS_CardBinding
         {
             public CIMS_CatalogEntry entry;
@@ -51,24 +54,53 @@ namespace CustomInMatchShop
             timerLabel.text = $"<color=#CCCCCC>Buy Time Remaining</color>  <b>{FormatTime(manager.BuyTimeRemaining)}</b>";
 
             var gunManager = manager.GetLocalGunManager();
+            var throwables = manager.Throwables;
             foreach (var card in cards)
             {
                 if (card.entry == null) continue;
 
+                bool isGrenade = card.entry.category == CIMS_ShopCategory.Grenades;
                 int resolved = CWS_Resolver.Resolve(card.entry.gunId);
-                bool owned = gunManager != null && CIMS_WeaponPurchase.IsEquipped(gunManager, resolved, card.entry.gunId);
                 bool canAfford = manager.Wallet >= card.entry.price;
+
+                bool ownedLook;
+                bool canBuy;
+
+                if (isGrenade)
+                {
+                    int carried = throwables != null ? throwables.GetTypeCount(card.entry.gunId) : 0;
+                    int bought = throwables != null ? throwables.GetBoughtCount(card.entry.gunId) : 0;
+                    int maxCarry = CIMS_ThrowableInventory.GetMaxCarryForEntry(card.entry);
+                    bool atLimit = throwables == null || !throwables.CanBuy(card.entry);
+                    ownedLook = carried >= 1;
+                    canBuy = canAfford && !atLimit;
+
+                    if (card.priceLabel != null)
+                        card.priceLabel.text = $"${card.entry.price}  {bought}/{maxCarry}";
+                }
+                else
+                {
+                    bool owned = gunManager != null && CIMS_WeaponPurchase.IsEquipped(gunManager, resolved, card.entry.gunId);
+                    ownedLook = owned;
+                    canBuy = canAfford && !owned;
+
+                    if (card.priceLabel != null)
+                        card.priceLabel.text = $"${card.entry.price}";
+                }
+
+                if (card.background != null)
+                    card.background.color = ownedLook ? OwnedFill : DefaultFill;
 
                 if (card.outline != null)
                 {
-                    card.outline.effectColor = owned ? Color.white : new Color(0.38f, 0.38f, 0.40f, 1f);
-                    card.outline.effectDistance = owned ? new Vector2(3f, -3f) : new Vector2(1.5f, -1.5f);
+                    card.outline.effectColor = ownedLook ? new Color(0.55f, 0.95f, 0.55f, 1f) : new Color(0.38f, 0.38f, 0.40f, 1f);
+                    card.outline.effectDistance = ownedLook ? new Vector2(3f, -3f) : new Vector2(1.5f, -1.5f);
                 }
 
                 if (card.group != null)
                 {
-                    card.group.alpha = owned ? 1f : canAfford ? 1f : 0.4f;
-                    card.group.interactable = !owned && canAfford;
+                    card.group.alpha = (ownedLook || canAfford) ? 1f : 0.4f;
+                    card.group.interactable = canBuy;
                 }
 
                 if (card.priceLabel != null)
