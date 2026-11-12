@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8c37b45381d7274587666ed6a75842b, type: 3}
+  m_Name: FPArmsSettings
+  m_EditorClassIdentifier: Assembly-CSharp::CustomArmsSystem.CAS_FPArmsSettings
+  defaultCombination: {fileID: 11400000, guid: 8f5ed985282976a43a709a28dfb88945, type: 2}
+  templateMaterial: {fileID: 2100000, guid: a2c2fed17aa3c334a8c2489c5920e461, type: 2}
+  armsMesh: {fileID: 4300000, guid: 0be029693249571468c88c4b19ddc0cb, type: 3}
+  sleeveSmoothness: 0.25
+  skinSmoothness: 0.35
+  testPresets:
+  - {fileID: 11400000, guid: 8f5ed985282976a43a709a28dfb88945, type: 2}
+  - {fileID: 11400000, guid: 2e5041a4c977ee94e976ac1849cd3e9a, type: 2}
+  - {fileID: 11400000, guid: 4c631469febc49e43bb94f7bc4d8ab5d, type: 2}
+  - {fileID: 11400000, guid: f07db5346c6e7a74c91fbcfc61d7ed58, type: 2}
+  - {fileID: 11400000, guid: b91bb9d28b1f27e48baafeb28032bf02, type: 2}
+  - {fileID: 11400000, guid: bd84206ca9aea3b4cb52bec71863250c, type: 2}
+  - {fileID: 11400000, guid: efd2a931adb42344da55be09410da975, type: 2}

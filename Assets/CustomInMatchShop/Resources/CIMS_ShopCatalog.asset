@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d962c9e1fa5a324a8defb77eef16899, type: 3}
+  m_Name: CIMS_ShopCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::CustomInMatchShop.CIMS_ShopCatalog
+  entries:
+  - gunId: 0
+    price: 2700
+    category: 2
+    iconOverride: {fileID: 0}
+  - gunId: 1
+    price: 300
+    category: 0
+    iconOverride: {fileID: 0}
+  - gunId: 2
+    price: 1700
+    category: 1
+    iconOverride: {fileID: 0}
+  - gunId: 3
+    price: 300
+    category: 3
+    iconOverride: {fileID: 0}
+  - gunId: 4
+    price: 4750
+    category: 2
+    iconOverride: {fileID: 0}
+  - gunId: 6
+    price: 300
+    category: 3
+    iconOverride: {fileID: 0}
+  - gunId: 7
+    price: 5200
+    category: 1
+    iconOverride: {fileID: 0}
+  - gunId: 8
+    price: 300
+    category: 3
+    iconOverride: {fileID: 0}
+  - gunId: 9
+    price: 2700
+    category: 2
+    iconOverride: {fileID: 0}

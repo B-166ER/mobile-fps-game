@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e9e5b756165d4f4ca72ba83ea0f68ef, type: 3}
+  m_Name: Arms_RED_TEST
+  m_EditorClassIdentifier: Assembly-CSharp::CustomArmsSystem.CAS_ArmsCombination
+  id: RED_TEST
+  displayName: Red Test (default gloves, red sleeve + skin)
+  icon: {fileID: 0}
+  glove: {fileID: 11400000, guid: 26a27b8754a8b1a45b341c7fb4199988, type: 2}
+  sleeve: {fileID: 11400000, guid: 1b34f86a427893a49b7f16146ad68c0d, type: 2}
+  skin: {fileID: 11400000, guid: 79b9acfc8d465084f80c58e6beb3905d, type: 2}

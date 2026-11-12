@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 271b30fc43488ef4ba4d1c8fedfd1220, type: 3}
+  m_Name: Glove_FENNEC
+  m_EditorClassIdentifier: Assembly-CSharp::CustomArmsSystem.CAS_GloveData
+  id: FENNEC
+  displayName: Fennec
+  icon: {fileID: 0}
+  baseColor: {fileID: 2800000, guid: 8bb6359cb05da8a4291dd7992704538d, type: 3}
+  normal: {fileID: 2800000, guid: 7e34628e73fa8234aafaffcfcd6083b6, type: 3}
+  smoothnessMap: {fileID: 2800000, guid: 61884b74f114d584a8b0f97385802893, type: 3}
+  smoothness: 1

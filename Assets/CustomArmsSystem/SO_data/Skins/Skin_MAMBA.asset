@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a2fe4252b6750349912bb1cb9a30243, type: 3}
+  m_Name: Skin_MAMBA
+  m_EditorClassIdentifier: Assembly-CSharp::CustomArmsSystem.CAS_SkinData
+  id: MAMBA
+  displayName: Mamba Deep Tone
+  icon: {fileID: 0}
+  baseColor: {fileID: 2800000, guid: 28ca90d8b174cc442b044b4b13845981, type: 3}
+  normal: {fileID: 2800000, guid: f21b69a81ba3118479fecb5e7df849cd, type: 3}
